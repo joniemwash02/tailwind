@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TAILWIND CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- OPTIONAL: customize colors/fonts -->
+  <!--
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            customBlue: "#1e40af",
+          }
+        }
+      }
+    }
+  </script>
+  -->
+
+  <title>My Website</title>
+</head>
+<body>
+
+<div class="min-h-screen bg-teal-100 flex flex-col">
+
+  <!-- STICKY HEADER -->
+  <div class="sticky top-0 z-50 flex justify-between bg-blue-500 px-6 py-4 text-teal-100">
+    <h1 class="text-xl font-extrabold tracking-tighter text-white">my website</h1>
+    <nav class="flex gap-4 md:block">
+      <a href="#">blog</a>
+      <a href="#">services</a>
+      <a href="#">about us</a>
+    </nav>
+  </div>
+
+  <div class="space-y-8 flex-grow">
+    <section class="mt-8 text-center">
+      <h2 class="mb-4 text-4xl font-semibold sm:text-amber-800 md:text-9xl md:text-blue-800">welcome</h2>
+      <p>here is the main content</p>
+    </section>
+
+    <section>
+      <h2 class="mb-4 text-center text-4xl font-semibold">features</h2>
+      <div class="grid gap-3.5 p-6 sm:grid-cols-2 md:grid-cols-3">
+        <div class="rounded-xl bg-blue-200 p-4 hover:bg-blue-200/50 hover:text-teal-500 hover:shadow-2xs">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 2</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 3</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 2</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 3</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 3</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 1</div>
+        <div class="rounded-xl bg-blue-200 p-4">feature 2</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- STICKY FOOTER -->
+  <div class="bg-blue-500 p-6 text-center text-teal-100">
+    &copy;2025 my website. All rights reserved
+  </div>
+
+</div>
+
+</body>
+</html>
